@@ -1,0 +1,19 @@
+{
+  "name": "neo-design-patterns-hw-05",
+  "version": "1.0.0",
+  "description": "Домашнє завдання до Теми 5",
+  "main": "index.js",
+  "scripts": {
+    "start": "ts-node main.ts",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "KaterynaYevych <katerinaevich@gmail.com>",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^25.8.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
